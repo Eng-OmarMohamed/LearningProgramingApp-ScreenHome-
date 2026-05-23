@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:learningprograming_app/Home/HomeScreen.dart';
 
-import 'package:learningprograming_app/main.dart';
+import 'package:learningprograming_app/Main/main.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
