@@ -1,0 +1,78 @@
+import '../Colors/AppColor.dart';
+import '../Icons/IconsApp.dart';
+
+
+final List<Map<String, dynamic>> courses = [
+  {
+    "title": "Flutter & Dart – Complete Guide",
+    "subtitle": "Build beautiful apps for Android & iOS",
+    "lessons": "48 Lessons",
+    "duration": "8h 30m",
+    "rating": "4.8",
+    "icon": IconsApp.coursesFlutter,
+    "color": AppColor.coursesFlutter,
+  },
+  {
+    "title": "Python for Beginners",
+    "subtitle": "Learn Python from scratch",
+    "lessons": "36 Lessons",
+    "duration": "6h 15m",
+    "rating": "4.7",
+    "icon": IconsApp.coursesPython,
+    "color": AppColor.coursesPython,
+  },
+  {
+    "title": "Front-End Development",
+    "subtitle": "HTML, CSS, JavaScript & React",
+    "lessons": "72 Lessons",
+    "duration": "14h 10m",
+    "rating": "4.9",
+    "icon": IconsApp.coursesFrontEnd,
+    "color": AppColor.coursesFrontEnd,
+  },
+  {
+    "title": "C++ Programming Masterclass",
+    "subtitle": "Learn OOP & problem solving",
+    "lessons": "55 Lessons",
+    "duration": "9h 20m",
+    "rating": "4.7",
+    "icon": IconsApp.courses_CPlusPlus,
+    "color": AppColor.courses_CPlusPlus,
+  },
+  {
+    "title": "Back-End Development",
+    "subtitle": "Node.js, Express & MongoDB",
+    "lessons": "65 Lessons",
+    "duration": "11h 25m",
+    "rating": "4.8",
+    "icon": IconsApp.courses_BackEnd,
+    "color": AppColor.courses_BackEnd,
+  },
+  {
+    "title": "Cyber Security Basics",
+    "subtitle": "Protect systems & networks",
+    "lessons": "34 Lessons",
+    "duration": "6h 10m",
+    "rating": "4.6",
+    "icon": IconsApp.courses_CyberSecurity,
+    "color": AppColor.courses_CyberSecurity,
+  },
+  {
+    "title": "Machine Learning",
+    "subtitle": "AI & Neural Networks fundamentals",
+    "lessons": "58 Lessons",
+    "duration": "13h 20m",
+    "rating": "4.9",
+    "icon": IconsApp.courses_MachineLearning,
+    "color": AppColor.courses_MachineLearning,
+  },
+  {
+    "title": "UI/UX Design",
+    "subtitle": "Create modern mobile interfaces",
+    "lessons": "41 Lessons",
+    "duration": "7h 45m",
+    "rating": "4.7",
+    "icon": IconsApp.courses_UI_UX,
+    "color": AppColor.courses_UI_UX,
+  },
+];
